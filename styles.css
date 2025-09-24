@@ -1,0 +1,40 @@
+body {
+	background-color: pink;
+	
+}
+
+h1 {
+	text-align: center;
+	color: violet;
+}
+
+h3 {
+	text-align: center;
+}
+p  { 
+	font-size: 20px;
+	
+
+}
+
+div {
+
+	display: flex;
+	background-color: lightblue;
+	width: 1000px;
+	margin: 20px auto;
+	text-align: center;
+	padding: 20px;
+	border-radius: 20px;
+	font-family: "abadi",Arial,sans-serif;
+}
+
+button {
+	display: block;
+	margin: 20px auto;
+	padding: 20px;
+	border-radius: 35px;
+	background-color: red;
+	cursor: pointer;
+
+}
